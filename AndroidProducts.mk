@@ -17,3 +17,11 @@
 PRODUCT_MAKEFILES := \
     $(LOCAL_DIR)/full_baracus_tab.mk \
     $(LOCAL_DIR)/lineage_baracus_tab.mk
+
+COMMON_LUNCH_CHOICES := \
+    full_baracus_tab-eng \
+    full_baracus_tab-user \
+    full_baracus_tab-userdebug \
+    lineage_baracus_tab-eng \
+    lineage_baracus_tab-user \
+    lineage_baracus_tab-userdebug
