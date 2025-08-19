@@ -20,7 +20,8 @@ PRODUCT_CHARACTERISTICS := tablet
 
 # Overlays
 DEVICE_PACKAGE_OVERLAYS += \
-    device/nvidia/foster_tab/overlay
+    device/nvidia/foster_tab/overlay \
+    device/google/baracus_tab/overlay-tab
 
 PRODUCT_COPY_FILES += \
     frameworks/native/data/etc/android.hardware.touchscreen.multitouch.jazzhand.xml:system/etc/permissions/android.hardware.touchscreen.multitouch.jazzhand.xml \
